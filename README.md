@@ -1,2 +1,5 @@
-# codeaibc-ghaziakhan-serenity-cove-spa-studio
-serenity-cove-spa-studio by Ghazia Khan
+# serenity-cove-spa-studio
+
+Built by **Ghazia Khan** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/ghaziakhan/serenity-cove-spa-studio/
